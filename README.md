@@ -4,6 +4,88 @@ An offline-capable, unofficial CompTIA A+ active-recall trainer built with HTML,
 
 **[Open the web trainer](https://rswanger.github.io/APlus-Flashcard-Trainer-Public/)** | [Study notes](notes/Study-Notes.md)
 
+## Start here — no technical experience needed
+
+You do not need a GitHub account, programming knowledge, Python, or an installation to study.
+
+### Option 1: Study online (easiest)
+
+1. Click **[Open the free flashcard trainer](https://rswanger.github.io/APlus-Flashcard-Trainer-Public/)**.
+2. It opens in your normal web browser. There is nothing to install or sign in to.
+3. Bookmark the page so you can find it again. Your progress is saved in that browser when local storage is available.
+4. If you'd like to read before practicing, open the [study notes](notes/Study-Notes.md). They include explanations, tables, terminology and reference links.
+
+### Option 2: Download it to your computer (works offline)
+
+1. Click **[Download the complete trainer as a ZIP file](https://github.com/rswanger/APlus-Flashcard-Trainer-Public/archive/refs/heads/main.zip)**. You can also click the green **Code** button at the top of the GitHub repository, then select **Download ZIP**.
+2. Open your computer's **Downloads** folder. Look for a file named something like `APlus-Flashcard-Trainer-Public-main.zip`. A ZIP is a compressed folder containing the whole program.
+3. Unzip it first. On Windows, right-click the ZIP and select **Extract All**, then select **Extract**. On macOS, double-click the ZIP to extract it.
+4. Open the extracted folder. If there is another folder named `APlus-Flashcard-Trainer-Public-main` inside it, open that too.
+5. Find the file named `index.html` (Windows may show it as just `index`). Double-click it to open the trainer in your browser. If prompted to choose an app, select a web browser such as Edge, Chrome, Firefox or Safari.
+6. Keep the entire extracted folder together in a location you can find later; do not move just the HTML file. Open that same file next time to keep using the offline trainer.
+
+You do not need to download files individually, use Git, run commands, or download an executable. If you prefer, you can use the online version instead.
+
+### Your first study session
+
+1. Under **Modules**, select the topics you want to practice. To study RAM only, click **Clear**, then select Module 5. **All modules** selects everything.
+2. Under **Card type**, leave both **Acronyms & terms** and **Recall facts** checked to practice everything, or select only the type you want.
+3. Under **Study mode**, choose **Mastery — unmastered** to work toward mastering every card.
+4. Read the question and try to recall the answer without looking. Say it out loud or write it down if that helps.
+5. Click **Reveal answer**.
+6. Compare the answer to yours. Click **Got it** if you remembered it correctly; click **Missed it** if you did not.
+7. Look at the updated streak (for example, 1/5) and feedback. Click **Next card** when you are ready to continue.
+8. Keep going for 10–15 minutes. You can stop at any time.
+
+The other study modes:
+
+| Mode | What it does |
+| --- | --- |
+| Mastery — unmastered | Random practice from selected cards that have not yet been mastered. |
+| Module practice — all cards | Practice every selected card, including ones you have already mastered. Grades still update mastery. |
+| Review mastered | Quiz yourself on mastered cards. Missing one sends it back to learning. |
+
+### How mastery works
+
+Each card has **its own** streak; getting five different cards right does not master them.
+
+| What happens to one card | Its streak |
+| --- | --- |
+| First correct recall | 1/5 |
+| Next correct recall | 2/5 |
+| Three more correct recalls, without a miss in between | 5/5 — mastered |
+| Incorrect recall at any point | Resets to 0/5 |
+| Skip without grading | No change |
+
+Once mastered, a card moves into the **Mastered cards** list for your current selection. In Mastery mode it no longer appears in the normal practice queue. To practice it again, choose **Review mastered**, or click **Return to learning** next to it.
+
+### Save and move your progress
+
+Your progress is saved automatically in the browser you use, not to an account. Look for **Progress saved locally** near the top. Using a different browser, device, private browsing window, or moving between the web and offline versions can make it look like you are starting over.
+
+**Make a backup:**
+
+1. Under **Progress & deck**, click **Export backup**.
+2. A file named `A-plus-flashcards-backup.json` is downloaded. Keep it somewhere safe, such as a personal folder or backup drive.
+3. Export another backup periodically, especially before updating an offline copy or clearing browser data.
+
+**Restore your backup:**
+
+1. Open the trainer on the browser or device where you want to study.
+2. Click **Import backup / new cards**.
+3. Select your saved `A-plus-flashcards-backup.json` file and confirm the prompt.
+4. Your saved progress is merged into the trainer. The newer built-in card definitions are retained.
+
+**Reset selected progress** erases the learning history for selected cards after confirmation. Do not use it unless you intentionally want to start those cards over.
+
+### If something doesn't work
+
+- **No cards appear:** Select at least one module and one card type. If all selected cards are mastered, choose Module practice or Review mastered.
+- **Downloaded trainer will not load:** Ensure you extracted the ZIP and kept all its folders and files together. Try opening `index.html` again, or use the online version.
+- **Progress is missing:** Reopen the same browser and version you previously used, or import your backup.
+- **A fact seems incorrect:** Use the repository's **Issues** tab to report the question and what you think needs correcting. Do not include private information.
+
+---
 ## About this project
 
 This is an ongoing study project for CompTIA A+ Core 1 (220-1201). I am building an organized learning resource as I work through hardware, troubleshooting, operating-system tools and practical labs. The goal is to make the material understandable and useful in real help-desk work, rather than simply memorize exam answers.
@@ -34,19 +116,13 @@ Each card has an independent consecutive-correct streak from 0 to 5. Reveal the 
 
 This is a public-friendly edition of an ongoing personal learning project. It is not affiliated with or endorsed by CompTIA, and it does not contain actual exam questions or copied course illustrations. The full illustrated personal Word document is intentionally kept private.
 
-## Use the trainer
+## Optional keyboard shortcuts
 
-1. Download or clone the repository and extract the ZIP into a folder you want to keep. Alternatively, open the web trainer above.
-2. Double-click `index.html` in that folder. No installation or web server is required.
-3. Select modules and choose Mastery, Module practice, or Review mastered.
-4. Recall a card, reveal the answer, and grade your own response.
-5. Check the updated streak, then click **Next card**. Five consecutive correct responses on an individual card earn mastery. One miss resets that card's streak.
+Space reveals the answer; 1 marks missed; 2 marks correct; Enter advances after grading; S skips an ungraded card. Use the mouse or touch controls instead if you prefer.
 
-**Keyboard:** Space reveals the answer; 1 marks missed; 2 marks correct; Enter advances after grading; S skips an ungraded card. Buttons also work by mouse.
+## For developers and contributors
 
-### Transfer your existing progress (important)
-
-From your earlier single-file trainer, click **Export backup**. In this project, open index.html and use **Import backup / new cards** to restore the JSON backup. The 235 existing card IDs and progress structure are unchanged. Keep the same browser, browser profile, and file location; localStorage may be tied to the path or origin and can be cleared by browser settings. Export a backup periodically. Progress stays local and is not sent to a server.
+The following sections are optional. You do not need to understand Git, JSON, Python or JavaScript to study using the trainer.
 
 ## Project structure
 
