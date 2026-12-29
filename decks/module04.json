@@ -1,0 +1,576 @@
+[
+    {
+        "id": "7a9423ec90225ad87f91",
+        "module": 4,
+        "question": "What does CPU mean, or what is its function?",
+        "answer": "Central Processing Unit — executes instructions and processes data.",
+        "kind": "Term"
+    },
+    {
+        "id": "4f68d5fed57373f81d33",
+        "module": 4,
+        "question": "What does CU mean, or what is its function?",
+        "answer": "Control Unit — directs instruction execution.",
+        "kind": "Term"
+    },
+    {
+        "id": "ccbb2dece0ab3826e50f",
+        "module": 4,
+        "question": "What does ALU mean, or what is its function?",
+        "answer": "Arithmetic Logic Unit — performs arithmetic and logical operations.",
+        "kind": "Term"
+    },
+    {
+        "id": "68234e77a4d5bd055c77",
+        "module": 4,
+        "question": "What does EDB mean, or what is its function?",
+        "answer": "External Data Bus — carries data between processor and other components.",
+        "kind": "Term"
+    },
+    {
+        "id": "34c919e13fc8283b3dab",
+        "module": 4,
+        "question": "What does ISA mean, or what is its function?",
+        "answer": "Instruction Set Architecture — instructions and behavior software can expect.",
+        "kind": "Term"
+    },
+    {
+        "id": "e9551d34a60fcccaf171",
+        "module": 4,
+        "question": "What does CISC mean, or what is its function?",
+        "answer": "Complex Instruction Set Computing — rich instruction set; x86/x64.",
+        "kind": "Term"
+    },
+    {
+        "id": "a00d9f2249bb4aa585f8",
+        "module": 4,
+        "question": "What does RISC mean, or what is its function?",
+        "answer": "Reduced Instruction Set Computing — simpler instruction design; Arm family.",
+        "kind": "Term"
+    },
+    {
+        "id": "86262a309407eef34314",
+        "module": 4,
+        "question": "What does Arm (ARM) mean, or what is its function?",
+        "answer": "Advanced RISC Machine (historical) — RISC architecture family; now branded Arm.",
+        "kind": "Term"
+    },
+    {
+        "id": "3a51140a7ca56de88a84",
+        "module": 4,
+        "question": "What does x86 / IA-32 mean, or what is its function?",
+        "answer": "Intel Architecture, 32-bit — 32-bit x86 ISA in this context.",
+        "kind": "Term"
+    },
+    {
+        "id": "e44ae0d6e80012c2583f",
+        "module": 4,
+        "question": "What does x64 / AMD64 mean, or what is its function?",
+        "answer": "x86-64 — 64-bit extension of x86 introduced by AMD.",
+        "kind": "Term"
+    },
+    {
+        "id": "a75286c63ad80fcd3a74",
+        "module": 4,
+        "question": "What does IPC mean, or what is its function?",
+        "answer": "Instructions Per Cycle — number of instructions completed per clock cycle.",
+        "kind": "Term"
+    },
+    {
+        "id": "a8a2fb190d8ebad26709",
+        "module": 4,
+        "question": "What does SMT mean, or what is its function?",
+        "answer": "Simultaneous Multithreading — one physical core exposes multiple logical processors.",
+        "kind": "Term"
+    },
+    {
+        "id": "843f4bbc9bee9662a3c5",
+        "module": 4,
+        "question": "What does PAE mean, or what is its function?",
+        "answer": "Physical Address Extension — allows certain 32-bit systems to address more physical RAM.",
+        "kind": "Term"
+    },
+    {
+        "id": "ac1824df168f9c10f0de",
+        "module": 4,
+        "question": "What does Hz / MHz / GHz mean, or what is its function?",
+        "answer": "Hertz / Megahertz / Gigahertz — 1 / million / billion clock cycles per second.",
+        "kind": "Term"
+    },
+    {
+        "id": "db04d3332566f5c8183b",
+        "module": 4,
+        "question": "What does b / B mean, or what is its function?",
+        "answer": "Bit / Byte — one binary value / eight bits.",
+        "kind": "Term"
+    },
+    {
+        "id": "9900ab1dec766a02487a",
+        "module": 4,
+        "question": "What does GB / GiB mean, or what is its function?",
+        "answer": "Gigabyte / Gibibyte — 10⁹ / 2³⁰ bytes; 32 address bits = 4 GiB.",
+        "kind": "Term"
+    },
+    {
+        "id": "c9975e57e1962a8fc183",
+        "module": 4,
+        "question": "What does EB / EiB mean, or what is its function?",
+        "answer": "Exabyte / Exbibyte — 10¹⁸ / 2⁶⁰ bytes; 64 address bits = 16 EiB theoretically.",
+        "kind": "Term"
+    },
+    {
+        "id": "5e435eb1b706b40e1835",
+        "module": 4,
+        "question": "What does Address / data / control bus mean, or what is its function?",
+        "answer": "Location / contents / commands — distinct signals; bitness is not physical bus width.",
+        "kind": "Term"
+    },
+    {
+        "id": "009d678144e7c7167d4a",
+        "module": 4,
+        "question": "What does Register / cache mean, or what is its function?",
+        "answer": "Fast CPU storage — registers hold immediate values; L1/L2/L3 (Level 1/2/3) caches hold frequently needed data/instructions.",
+        "kind": "Term"
+    },
+    {
+        "id": "bb43c5c764bbe9c98170",
+        "module": 4,
+        "question": "What does Pipeline / core mean, or what is its function?",
+        "answer": "Overlapping stages / processing unit — pipelining improves throughput; cores execute independent instruction streams.",
+        "kind": "Term"
+    },
+    {
+        "id": "9a44af0cc68a1ed7854c",
+        "module": 4,
+        "question": "What does F-D-E-S mean, or what is its function?",
+        "answer": "Fetch, Decode, Execute, Store — simplified instruction-cycle sequence.",
+        "kind": "Term"
+    },
+    {
+        "id": "6d762fa4161576e52e93",
+        "module": 4,
+        "question": "What does BIOS mean, or what is its function?",
+        "answer": "Basic Input/Output System — legacy firmware that initializes hardware.",
+        "kind": "Term"
+    },
+    {
+        "id": "5eb07b83da89dde12348",
+        "module": 4,
+        "question": "What does UEFI mean, or what is its function?",
+        "answer": "Unified Extensible Firmware Interface — modern firmware interface for startup/configuration.",
+        "kind": "Term"
+    },
+    {
+        "id": "db71b58df901670e8c22",
+        "module": 4,
+        "question": "What does DDR mean, or what is its function?",
+        "answer": "Double Data Rate — memory transfers on both clock edges; DDR4/DDR5 are distinct generations.",
+        "kind": "Term"
+    },
+    {
+        "id": "1ff21c8dca8f5d347373",
+        "module": 4,
+        "question": "What does RAM mean, or what is its function?",
+        "answer": "Random Access Memory — working memory; capacity and generation affect compatibility.",
+        "kind": "Term"
+    },
+    {
+        "id": "439c391fcd5562a7b78f",
+        "module": 4,
+        "question": "What does OS mean, or what is its function?",
+        "answer": "Operating System — software and drivers must be compatible with CPU architecture.",
+        "kind": "Term"
+    },
+    {
+        "id": "adb38c5ccb6f2b1b6182",
+        "module": 4,
+        "question": "What does GPU mean, or what is its function?",
+        "answer": "Graphics Processing Unit — may be integrated or discrete.",
+        "kind": "Term"
+    },
+    {
+        "id": "d35bac5a663f170db9f2",
+        "module": 4,
+        "question": "What does iGPU mean, or what is its function?",
+        "answer": "Integrated Graphics Processing Unit — graphics integrated into the processor or package.",
+        "kind": "Term"
+    },
+    {
+        "id": "842f3efc950970ab2e7f",
+        "module": 4,
+        "question": "What does AMD / APU mean, or what is its function?",
+        "answer": "Advanced Micro Devices / Accelerated Processing Unit — AMD is a CPU maker; an APU combines CPU and graphics.",
+        "kind": "Term"
+    },
+    {
+        "id": "eb8b6c623ec0241de9fe",
+        "module": 4,
+        "question": "What does PSU mean, or what is its function?",
+        "answer": "Power Supply Unit — size for complete system power needs.",
+        "kind": "Term"
+    },
+    {
+        "id": "2b2ec5c885e0704ad8ea",
+        "module": 4,
+        "question": "What does IoT mean, or what is its function?",
+        "answer": "Internet of Things — connected embedded devices; often use efficient processors.",
+        "kind": "Term"
+    },
+    {
+        "id": "17f003b9b3ed52bc11e7",
+        "module": 4,
+        "question": "What does Intel K mean, or what is its function?",
+        "answer": "Unlocked multiplier — allows supported overclocking; not unlimited speed.",
+        "kind": "Term"
+    },
+    {
+        "id": "041569a2955f1ebf902c",
+        "module": 4,
+        "question": "What does Intel F / KF mean, or what is its function?",
+        "answer": "Discrete graphics required — KF also has unlocked multiplier.",
+        "kind": "Term"
+    },
+    {
+        "id": "0d08e67c78ea2c4025dd",
+        "module": 4,
+        "question": "What does Intel H / U / T mean, or what is its function?",
+        "answer": "Mobile / efficiency / desktop suffixes — H = higher mobile performance; U = mobile efficiency; T = power-optimized desktop.",
+        "kind": "Term"
+    },
+    {
+        "id": "f422b71d57dee283d032",
+        "module": 4,
+        "question": "What does AMD X / G / F mean, or what is its function?",
+        "answer": "Model suffixes — X performance-oriented; G graphics-focused desktop APU; F typically needs discrete GPU.",
+        "kind": "Term"
+    },
+    {
+        "id": "fe246571978d669385e6",
+        "module": 4,
+        "question": "What does AMD X3D mean, or what is its function?",
+        "answer": "3D V-Cache — additional stacked cache; example: Ryzen 7 9800X3D.",
+        "kind": "Term"
+    },
+    {
+        "id": "d2b1d722f8460f389ad4",
+        "module": 4,
+        "question": "What does Zen mean, or what is its function?",
+        "answer": "AMD microarchitecture family — series number does not equal Zen generation.",
+        "kind": "Term"
+    },
+    {
+        "id": "704bb004402ee636533c",
+        "module": 4,
+        "question": "What does Socket / chipset mean, or what is its function?",
+        "answer": "Physical CPU interface / platform controller — exact socket alone does not guarantee support.",
+        "kind": "Term"
+    },
+    {
+        "id": "0b6cf5e10a6d733618d9",
+        "module": 4,
+        "question": "What does Base / boost clock mean, or what is its function?",
+        "answer": "Published reference / higher dynamic frequency — boost depends on available power, temperature and workload.",
+        "kind": "Term"
+    },
+    {
+        "id": "4b29f04cb8fb8096d330",
+        "module": 4,
+        "question": "What does Overclocking mean, or what is its function?",
+        "answer": "Operation beyond specified clock settings — limited by power, voltage, cooling and stability.",
+        "kind": "Term"
+    },
+    {
+        "id": "718725602e39cf027028",
+        "module": 4,
+        "question": "What does Virtualization mean, or what is its function?",
+        "answer": "Hardware-assisted virtual machines — core/thread count, RAM and supported virtualization matter.",
+        "kind": "Term"
+    },
+    {
+        "id": "a12128fe4d8b960835c9",
+        "module": 4,
+        "question": "What does TDP mean, or what is its function?",
+        "answer": "Thermal Design Power — cooling-design target in watts; not necessarily maximum electrical draw.",
+        "kind": "Term"
+    },
+    {
+        "id": "246768e47fe49a3c815a",
+        "module": 4,
+        "question": "What does IHS mean, or what is its function?",
+        "answer": "Integrated Heat Spreader — metal lid that spreads heat from die to cooler.",
+        "kind": "Term"
+    },
+    {
+        "id": "a8947cd82fea7ac65e0a",
+        "module": 4,
+        "question": "What does TIM mean, or what is its function?",
+        "answer": "Thermal Interface Material — fills microscopic gaps; commonly thermal paste.",
+        "kind": "Term"
+    },
+    {
+        "id": "97d97ca906a6496daa9e",
+        "module": 4,
+        "question": "What does AIO mean, or what is its function?",
+        "answer": "All-in-One — sealed, preassembled liquid cooling loop.",
+        "kind": "Term"
+    },
+    {
+        "id": "6a0b54bec37cb33286e3",
+        "module": 4,
+        "question": "What does CFM mean, or what is its function?",
+        "answer": "Cubic Feet per Minute — airflow volume per minute.",
+        "kind": "Term"
+    },
+    {
+        "id": "17a3131d234bfe1231b7",
+        "module": 4,
+        "question": "What does dB / dBA mean, or what is its function?",
+        "answer": "Decibel / A-weighted decibel — sound level; higher values indicate more noise under comparable conditions.",
+        "kind": "Term"
+    },
+    {
+        "id": "3ef9fa821a6f9e078a5c",
+        "module": 4,
+        "question": "What does RPM mean, or what is its function?",
+        "answer": "Revolutions Per Minute — fan or pump rotational speed.",
+        "kind": "Term"
+    },
+    {
+        "id": "c0472ba28be6a827504c",
+        "module": 4,
+        "question": "What does ESD mean, or what is its function?",
+        "answer": "Electrostatic Discharge — static electricity transfer that may damage electronics.",
+        "kind": "Term"
+    },
+    {
+        "id": "40a9c4a0c6e646073f4a",
+        "module": 4,
+        "question": "What does AC / W mean, or what is its function?",
+        "answer": "Alternating Current / Watt — disconnect AC power before handling hardware; W measures power.",
+        "kind": "Term"
+    },
+    {
+        "id": "a040cbf435d1a8b25afa",
+        "module": 4,
+        "question": "What does ZIF mean, or what is its function?",
+        "answer": "Zero Insertion Force — seat aligned processor without pushing; retention mechanism secures it.",
+        "kind": "Term"
+    },
+    {
+        "id": "980c4a691669c0d022d9",
+        "module": 4,
+        "question": "What does POST mean, or what is its function?",
+        "answer": "Power-On Self-Test — firmware startup checks before loading the OS.",
+        "kind": "Term"
+    },
+    {
+        "id": "f0b19c111c16161ffb1c",
+        "module": 4,
+        "question": "What does LGA mean, or what is its function?",
+        "answer": "Land Grid Array — flat CPU lands; contacts in socket (Intel desktop, AMD AM5).",
+        "kind": "Term"
+    },
+    {
+        "id": "3007532e34bd1d446d3e",
+        "module": 4,
+        "question": "What does PGA mean, or what is its function?",
+        "answer": "Pin Grid Array — pins on CPU; holes in socket (AMD AM4).",
+        "kind": "Term"
+    },
+    {
+        "id": "cfeb95125f2eda2ab6b7",
+        "module": 4,
+        "question": "What does BGA mean, or what is its function?",
+        "answer": "Ball Grid Array — solder balls connect package to board; typically not socket-replaceable.",
+        "kind": "Term"
+    },
+    {
+        "id": "e1ae2f2534a42c2d4384",
+        "module": 4,
+        "question": "What does Thermal throttling mean, or what is its function?",
+        "answer": "Protective frequency/power reduction — limits heat when temperature approaches safe thresholds.",
+        "kind": "Term"
+    },
+    {
+        "id": "4606a43a503548dca210",
+        "module": 4,
+        "question": "What does Heat sink / heat pipe mean, or what is its function?",
+        "answer": "Heat-dissipation surfaces / heat transfer tube — moves heat toward fins and airflow.",
+        "kind": "Term"
+    },
+    {
+        "id": "4b586feb5ab5b327dd2d",
+        "module": 4,
+        "question": "What does Water block / radiator mean, or what is its function?",
+        "answer": "Heat pickup / heat rejection — block transfers heat into coolant; radiator releases it to air.",
+        "kind": "Term"
+    },
+    {
+        "id": "6cfc2d63207b62104eed",
+        "module": 4,
+        "question": "What does Pump / reservoir mean, or what is its function?",
+        "answer": "Coolant circulation / storage — reservoir aids filling and bleeding in custom loops.",
+        "kind": "Term"
+    },
+    {
+        "id": "1867e39402db1007b9aa",
+        "module": 4,
+        "question": "What does Phase-change / chiller mean, or what is its function?",
+        "answer": "Refrigeration-based cooling — specialized methods; may present condensation concerns.",
+        "kind": "Term"
+    },
+    {
+        "id": "5fdb8be92f601084cf10",
+        "module": 4,
+        "question": "What does Root cause / verification mean, or what is its function?",
+        "answer": "Underlying fault / proof of resolution — confirm POST, CPU detection, cooler operation and stable OS behavior.",
+        "kind": "Term"
+    },
+    {
+        "id": "ab83ac9ac8c9f20bd391",
+        "module": 4,
+        "question": "How many bits are in one byte?",
+        "answer": "8 bits.",
+        "kind": "Fact"
+    },
+    {
+        "id": "05c4556262e59759c7d1",
+        "module": 4,
+        "question": "What is the theoretical byte-addressable limit of 32 address bits?",
+        "answer": "2³² bytes = 4 GiB.",
+        "kind": "Fact"
+    },
+    {
+        "id": "dc779c8d195bdc15cb89",
+        "module": 4,
+        "question": "What is the theoretical byte-addressable limit of 64 address bits?",
+        "answer": "2⁶⁴ bytes = 16 EiB; practical limits are much lower.",
+        "kind": "Fact"
+    },
+    {
+        "id": "4235bf7c25e9d2498f7c",
+        "module": 4,
+        "question": "Are x64 and x86 examples of RISC or CISC?",
+        "answer": "Both are x86-family CISC architectures.",
+        "kind": "Fact"
+    },
+    {
+        "id": "013bbdbf576ac902d628",
+        "module": 4,
+        "question": "What is the order of the simplified CPU instruction cycle?",
+        "answer": "Fetch, decode, execute, store (where applicable).",
+        "kind": "Fact"
+    },
+    {
+        "id": "2d92fcdcb8b02a769c41",
+        "module": 4,
+        "question": "What is the difference between a physical core and logical processor?",
+        "answer": "A physical core executes instructions; SMT can expose multiple logical execution contexts per core.",
+        "kind": "Fact"
+    },
+    {
+        "id": "8685ea8deacbf5be92e7",
+        "module": 4,
+        "question": "Does 4 GHz mean the CPU completes exactly four billion instructions per second?",
+        "answer": "No. It is four billion clock cycles per second; instructions per cycle vary.",
+        "kind": "Fact"
+    },
+    {
+        "id": "9dc77deb2669eb5ebeb7",
+        "module": 4,
+        "question": "If a CPU has eight cores with two threads per core, how many logical processors?",
+        "answer": "16 logical processors.",
+        "kind": "Fact"
+    },
+    {
+        "id": "d6e632ba111e7d4c1751",
+        "module": 4,
+        "question": "Where are the pins or contacts in an LGA socket?",
+        "answer": "Spring contacts in the motherboard socket; flat lands on the CPU.",
+        "kind": "Fact"
+    },
+    {
+        "id": "38fb922afa0fe1aaba61",
+        "module": 4,
+        "question": "Where are the pins in a PGA CPU?",
+        "answer": "On the processor; the socket has corresponding holes.",
+        "kind": "Fact"
+    },
+    {
+        "id": "d4e608b1712992fe5dc3",
+        "module": 4,
+        "question": "What distinguishes BGA from LGA/PGA?",
+        "answer": "BGA is normally soldered onto the board rather than socketed.",
+        "kind": "Fact"
+    },
+    {
+        "id": "b12ba8de67e35f7b28e6",
+        "module": 4,
+        "question": "What does Intel K indicate?",
+        "answer": "Unlocked CPU multiplier, subject to platform and thermal/power limits.",
+        "kind": "Fact"
+    },
+    {
+        "id": "dabece8e056fae0d2b8d",
+        "module": 4,
+        "question": "What does Intel F indicate?",
+        "answer": "No usable integrated graphics; discrete graphics required.",
+        "kind": "Fact"
+    },
+    {
+        "id": "6775101641fc188f3a64",
+        "module": 4,
+        "question": "What does Intel KF indicate?",
+        "answer": "Unlocked multiplier and no usable integrated graphics.",
+        "kind": "Fact"
+    },
+    {
+        "id": "58170864cda5bcaa9faf",
+        "module": 4,
+        "question": "What does AMD X3D designate?",
+        "answer": "Processor with additional stacked 3D V-Cache.",
+        "kind": "Fact"
+    },
+    {
+        "id": "becf5d22e1942bf5e97c",
+        "module": 4,
+        "question": "What is the usual function of thermal paste?",
+        "answer": "Fill microscopic air gaps between heat spreader and cooler to improve heat transfer.",
+        "kind": "Fact"
+    },
+    {
+        "id": "4d186788e0e3e10f2e0f",
+        "module": 4,
+        "question": "What is the heat path in an AIO liquid cooler?",
+        "answer": "CPU → thermal interface → water block → coolant → radiator → surrounding air.",
+        "kind": "Fact"
+    },
+    {
+        "id": "099aeb0e09ff0f496480",
+        "module": 4,
+        "question": "What is the difference between CFM and RPM?",
+        "answer": "CFM measures airflow volume per minute; RPM measures rotation speed.",
+        "kind": "Fact"
+    },
+    {
+        "id": "782437fc94fb6d654c81",
+        "module": 4,
+        "question": "Why might a CPU reduce its clock speed when hot?",
+        "answer": "Thermal throttling protects it by reducing power and heat.",
+        "kind": "Fact"
+    },
+    {
+        "id": "3a084ca0e8a073dffa48",
+        "module": 4,
+        "question": "What should be checked beyond matching a CPU socket?",
+        "answer": "Chipset, firmware/BIOS CPU support, power and cooling requirements, and memory/platform compatibility.",
+        "kind": "Fact"
+    },
+    {
+        "id": "38d1bb415da6b7bd1e66",
+        "module": 4,
+        "question": "Which tool can confirm CPU architecture on Windows?",
+        "answer": "Settings > System > About (System type).",
+        "kind": "Fact"
+    }
+]

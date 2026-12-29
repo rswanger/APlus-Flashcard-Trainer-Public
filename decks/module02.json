@@ -1,0 +1,51 @@
+[
+    {
+        "id": "c97705c3f8cacb04f049",
+        "module": 2,
+        "question": "What are the six troubleshooting steps in order?",
+        "answer": "1. Identify the problem.\n2. Establish a theory of probable cause.\n3. Test the theory.\n4. Establish a plan and implement the solution.\n5. Verify full functionality and implement preventive measures if applicable.\n6. Document findings, actions and outcomes.",
+        "kind": "Fact"
+    },
+    {
+        "id": "795506d794d6460bd1be",
+        "module": 2,
+        "question": "What are three actions during problem identification?",
+        "answer": "Question the user, investigate recent changes and symptoms, and review logs.",
+        "kind": "Fact"
+    },
+    {
+        "id": "15c79911289340e1a557",
+        "module": 2,
+        "question": "What do you do when the initial theory fails?",
+        "answer": "Establish a new theory or escalate when needed.",
+        "kind": "Fact"
+    },
+    {
+        "id": "e5d9c9e12031e1196cf2",
+        "module": 2,
+        "question": "What should you consider before implementing a solution?",
+        "answer": "Corporate policies, procedures, risks and impacts.",
+        "kind": "Fact"
+    },
+    {
+        "id": "dffb784e00c10ac844d2",
+        "module": 2,
+        "question": "What belongs in the documentation step?",
+        "answer": "Reported problem, findings, root cause if established, actions, resolution, verification and preventive measures.",
+        "kind": "Fact"
+    },
+    {
+        "id": "61e3d6a322765325a419",
+        "module": 2,
+        "question": "When do you implement preventive measures?",
+        "answer": "During verification of full system functionality, if appropriate.",
+        "kind": "Fact"
+    },
+    {
+        "id": "6689b582936c1f26f2d3",
+        "module": 2,
+        "question": "When should you consult the knowledge base?",
+        "answer": "When establishing a theory or researching a potential solution.",
+        "kind": "Fact"
+    }
+]

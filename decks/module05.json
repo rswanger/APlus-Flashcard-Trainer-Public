@@ -1,0 +1,821 @@
+[
+    {
+        "id": "772ccc61357f3d0cb20d",
+        "module": 5,
+        "question": "What does RAM mean, or what is its function?",
+        "answer": "Random Access Memory — volatile working memory used by the OS and active programs.",
+        "kind": "Term"
+    },
+    {
+        "id": "e1dcf36dc988174104b6",
+        "module": 5,
+        "question": "What does DRAM mean, or what is its function?",
+        "answer": "Dynamic Random Access Memory — memory cells require regular refresh.",
+        "kind": "Term"
+    },
+    {
+        "id": "c3a12db4a11adca6929d",
+        "module": 5,
+        "question": "What does SDRAM mean, or what is its function?",
+        "answer": "Synchronous Dynamic Random Access Memory — memory operations synchronized to an interface clock.",
+        "kind": "Term"
+    },
+    {
+        "id": "4604da555987a1ea9a93",
+        "module": 5,
+        "question": "What does SDR mean, or what is its function?",
+        "answer": "Single Data Rate — one data transfer per I/O clock cycle.",
+        "kind": "Term"
+    },
+    {
+        "id": "dfd83f7dcf004a075a76",
+        "module": 5,
+        "question": "What does DDR / DDR1–DDR5 mean, or what is its function?",
+        "answer": "Double Data Rate — two transfers per I/O clock cycle; generations have different electrical and physical specifications.",
+        "kind": "Term"
+    },
+    {
+        "id": "3a89f2da7ffbc6778aab",
+        "module": 5,
+        "question": "What does LPDDR mean, or what is its function?",
+        "answer": "Low-Power Double Data Rate — power-efficient memory often soldered in mobile devices.",
+        "kind": "Term"
+    },
+    {
+        "id": "0e7a75087ef27bac59cd",
+        "module": 5,
+        "question": "What does DIMM mean, or what is its function?",
+        "answer": "Dual Inline Memory Module — full-size memory module, commonly used in desktops.",
+        "kind": "Term"
+    },
+    {
+        "id": "5d1806869419f621af48",
+        "module": 5,
+        "question": "What does SO-DIMM mean, or what is its function?",
+        "answer": "Small Outline Dual Inline Memory Module — compact module, commonly used in laptops.",
+        "kind": "Term"
+    },
+    {
+        "id": "31e700bf61fdb1dfb8d7",
+        "module": 5,
+        "question": "What does PCB mean, or what is its function?",
+        "answer": "Printed Circuit Board — board on which module chips are mounted.",
+        "kind": "Term"
+    },
+    {
+        "id": "6edd97ffeffe53d2ab9b",
+        "module": 5,
+        "question": "What does b / B mean, or what is its function?",
+        "answer": "Bit / Byte — 8 bits = 1 byte. Lowercase b and uppercase B matter.",
+        "kind": "Term"
+    },
+    {
+        "id": "295cec06f5230d397804",
+        "module": 5,
+        "question": "What does MB / GB mean, or what is its function?",
+        "answer": "Megabyte / Gigabyte — decimal units: 1 million / 1 billion bytes.",
+        "kind": "Term"
+    },
+    {
+        "id": "998b37cbe21608d3cb64",
+        "module": 5,
+        "question": "What does MiB / GiB mean, or what is its function?",
+        "answer": "Mebibyte / Gibibyte — binary units: 2²⁰ / 2³⁰ bytes.",
+        "kind": "Term"
+    },
+    {
+        "id": "a150a3080ace93e413f6",
+        "module": 5,
+        "question": "What does MHz mean, or what is its function?",
+        "answer": "Megahertz — millions of clock cycles per second.",
+        "kind": "Term"
+    },
+    {
+        "id": "3fd361d8f0d625497c31",
+        "module": 5,
+        "question": "What does MT/s mean, or what is its function?",
+        "answer": "Megatransfers per second — millions of transfers per second; DDR I/O MHz × 2.",
+        "kind": "Term"
+    },
+    {
+        "id": "f5b393b2c57065087f63",
+        "module": 5,
+        "question": "What does MB/s mean, or what is its function?",
+        "answer": "Megabytes per second — amount of data transferred per second.",
+        "kind": "Term"
+    },
+    {
+        "id": "f2029aa75bc13af0e19d",
+        "module": 5,
+        "question": "What does PC / PC2–PC5 mean, or what is its function?",
+        "answer": "Memory bandwidth rating — DDR transfer rate × 8 gives theoretical MB/s on a 64-bit data path. DDR4-3200 = PC4-25600.",
+        "kind": "Term"
+    },
+    {
+        "id": "2bca8afeba97c2e81db8",
+        "module": 5,
+        "question": "What does Prefetch mean, or what is its function?",
+        "answer": "Internal data grouping — DDR1 2n; DDR2 4n; DDR3/4 8n; DDR5 16n. Supports higher transfer rates.",
+        "kind": "Term"
+    },
+    {
+        "id": "c23446652ae871290601",
+        "module": 5,
+        "question": "What does Capacity / density mean, or what is its function?",
+        "answer": "Storage size / chip capacity — module capacity in GB; individual chip density often in Gb.",
+        "kind": "Term"
+    },
+    {
+        "id": "d5330eaf65a6df409c98",
+        "module": 5,
+        "question": "What does Bandwidth mean, or what is its function?",
+        "answer": "Theoretical transfer throughput — not the same as capacity or latency.",
+        "kind": "Term"
+    },
+    {
+        "id": "2e2569b68ae758c984fa",
+        "module": 5,
+        "question": "What does Key notch mean, or what is its function?",
+        "answer": "Physical alignment feature — matching pins alone do not guarantee compatibility.",
+        "kind": "Term"
+    },
+    {
+        "id": "e34ea1bbfd9f136edee1",
+        "module": 5,
+        "question": "What does IMC mean, or what is its function?",
+        "answer": "Integrated Memory Controller — CPU component that controls communication with RAM.",
+        "kind": "Term"
+    },
+    {
+        "id": "367f659f3e254ec979b3",
+        "module": 5,
+        "question": "What does Memory channel mean, or what is its function?",
+        "answer": "Independent memory communication path — not a physical slot or rank.",
+        "kind": "Term"
+    },
+    {
+        "id": "3370fa404cb01ce3e1ff",
+        "module": 5,
+        "question": "What does Slot / socket mean, or what is its function?",
+        "answer": "Physical DIMM connector — four slots can belong to only two channels.",
+        "kind": "Term"
+    },
+    {
+        "id": "12b2f8a34a5e8b5cae64",
+        "module": 5,
+        "question": "What does Single / dual / triple / quad channel mean, or what is its function?",
+        "answer": "One / two / three / four channels populated — additional channels may improve bandwidth.",
+        "kind": "Term"
+    },
+    {
+        "id": "2449967bcf2c6d4bd284",
+        "module": 5,
+        "question": "What does Subchannel mean, or what is its function?",
+        "answer": "Subdivision of a channel data path — standard DDR5 DIMM has two 32-bit data subchannels.",
+        "kind": "Term"
+    },
+    {
+        "id": "3e1da4e07d5ac3d4a238",
+        "module": 5,
+        "question": "What does 1R / 2R mean, or what is its function?",
+        "answer": "Single rank / dual rank — one or two groups of DRAM devices selected together within a module.",
+        "kind": "Term"
+    },
+    {
+        "id": "2fc85047e87c70f50fe3",
+        "module": 5,
+        "question": "What does Single- / double-sided mean, or what is its function?",
+        "answer": "Physical chip placement — not automatically the same as single- or dual-rank.",
+        "kind": "Term"
+    },
+    {
+        "id": "0eaa0dd7d31382dfe27a",
+        "module": 5,
+        "question": "What does Matched kit mean, or what is its function?",
+        "answer": "Modules validated together — prefer matching specifications and supported slot placement.",
+        "kind": "Term"
+    },
+    {
+        "id": "9383f170530dc8732f7a",
+        "module": 5,
+        "question": "What does Flex Memory mean, or what is its function?",
+        "answer": "Asymmetric channel operation — on supported controllers, equal portions run dual-channel; remaining capacity runs single-channel.",
+        "kind": "Term"
+    },
+    {
+        "id": "d49085f34aeaa989fa59",
+        "module": 5,
+        "question": "What does Parity mean, or what is its function?",
+        "answer": "Error detection with a check bit — detects odd numbers of flipped bits; cannot correct them.",
+        "kind": "Term"
+    },
+    {
+        "id": "e765100b61485d05acf1",
+        "module": 5,
+        "question": "What does ECC mean, or what is its function?",
+        "answer": "Error Correction Code — uses extra check bits to detect and correct certain memory errors.",
+        "kind": "Term"
+    },
+    {
+        "id": "03644fc1108923a1e8c1",
+        "module": 5,
+        "question": "What does SECDED mean, or what is its function?",
+        "answer": "Single Error Correction, Double Error Detection — corrects one-bit errors and detects two-bit errors in a protected word.",
+        "kind": "Term"
+    },
+    {
+        "id": "2f4b1b8f199c99b4de0d",
+        "module": 5,
+        "question": "What does On-die ECC mean, or what is its function?",
+        "answer": "Error correction inside a DRAM chip — DDR5 feature; not equivalent to system-level ECC.",
+        "kind": "Term"
+    },
+    {
+        "id": "16e9ce71480ee1c8b190",
+        "module": 5,
+        "question": "What does UDIMM / RDIMM mean, or what is its function?",
+        "answer": "Unbuffered / Registered DIMM — different electrical designs; confirm platform support.",
+        "kind": "Term"
+    },
+    {
+        "id": "713ae7950a9fe3036fa4",
+        "module": 5,
+        "question": "What does SPD mean, or what is its function?",
+        "answer": "Serial Presence Detect — module-stored specifications, including supported speed, capacity and timings.",
+        "kind": "Term"
+    },
+    {
+        "id": "865cdbc7b1654cbe3347",
+        "module": 5,
+        "question": "What does JEDEC mean, or what is its function?",
+        "answer": "Joint Electron Device Engineering Council — industry standards organization; baseline RAM profiles.",
+        "kind": "Term"
+    },
+    {
+        "id": "f0e523966ee58532e4a0",
+        "module": 5,
+        "question": "What does XMP mean, or what is its function?",
+        "answer": "Extreme Memory Profile — Intel optional memory performance profiles.",
+        "kind": "Term"
+    },
+    {
+        "id": "6658f7019ac875f19e78",
+        "module": 5,
+        "question": "What does EXPO mean, or what is its function?",
+        "answer": "Extended Profiles for Overclocking — AMD optional memory performance profiles.",
+        "kind": "Term"
+    },
+    {
+        "id": "ad05e0961f0ddc7bc901",
+        "module": 5,
+        "question": "What does CL / CAS mean, or what is its function?",
+        "answer": "CAS latency / Column Address Strobe — read delay in clock cycles; CL22 means 22 cycles.",
+        "kind": "Term"
+    },
+    {
+        "id": "9b2c1598fc96d6551e20",
+        "module": 5,
+        "question": "What does CPU-Z mean, or what is its function?",
+        "answer": "CPUID hardware information utility — Memory shows active settings; SPD shows module specifications.",
+        "kind": "Term"
+    },
+    {
+        "id": "c00d6e4045829d886739",
+        "module": 5,
+        "question": "What does OS mean, or what is its function?",
+        "answer": "Operating System — manages memory allocation and applications.",
+        "kind": "Term"
+    },
+    {
+        "id": "31434b15dd209630c93d",
+        "module": 5,
+        "question": "What does MMU mean, or what is its function?",
+        "answer": "Memory Management Unit — hardware that translates virtual addresses to physical addresses.",
+        "kind": "Term"
+    },
+    {
+        "id": "b42ee874cb9c4c7712c1",
+        "module": 5,
+        "question": "What does Physical RAM mean, or what is its function?",
+        "answer": "Installed volatile memory — holds resident pages used by the system.",
+        "kind": "Term"
+    },
+    {
+        "id": "5e502c2065bf820c0875",
+        "module": 5,
+        "question": "What does Virtual memory mean, or what is its function?",
+        "answer": "Address-space management — always used by modern operating systems, even without paging.",
+        "kind": "Term"
+    },
+    {
+        "id": "1ab7637db9c049b39684",
+        "module": 5,
+        "question": "What does Virtual address space mean, or what is its function?",
+        "answer": "Process-visible addresses — mapped to physical RAM or other backing as needed.",
+        "kind": "Term"
+    },
+    {
+        "id": "2e8fe6c0ad664ae50d87",
+        "module": 5,
+        "question": "What does Page mean, or what is its function?",
+        "answer": "Fixed-size block of memory — unit managed and mapped by the operating system.",
+        "kind": "Term"
+    },
+    {
+        "id": "2822ec99f19121973945",
+        "module": 5,
+        "question": "What does Paging mean, or what is its function?",
+        "answer": "Page transfers / loading — may move pages to or from storage; occasional paging is normal.",
+        "kind": "Term"
+    },
+    {
+        "id": "14d1a7c0b8b4724a615e",
+        "module": 5,
+        "question": "What does pagefile.sys mean, or what is its function?",
+        "answer": "Windows primary paging file — supports committed memory and some crash dumps.",
+        "kind": "Term"
+    },
+    {
+        "id": "34d3eea1605961f53247",
+        "module": 5,
+        "question": "What does swapfile.sys mean, or what is its function?",
+        "answer": "Separate Windows system file — not the primary paging file.",
+        "kind": "Term"
+    },
+    {
+        "id": "90f37626fb4e519586b4",
+        "module": 5,
+        "question": "What does Swap space mean, or what is its function?",
+        "answer": "Linux disk-backed paging storage — can be a swap file or partition.",
+        "kind": "Term"
+    },
+    {
+        "id": "eeb9d02e389e69572b49",
+        "module": 5,
+        "question": "What does SSD / HDD mean, or what is its function?",
+        "answer": "Solid-State Drive / Hard Disk Drive — nonvolatile storage; both much slower than RAM for ordinary memory access.",
+        "kind": "Term"
+    },
+    {
+        "id": "18ce86dbbf612185c6d9",
+        "module": 5,
+        "question": "What does Commit charge mean, or what is its function?",
+        "answer": "Current committed memory — memory the OS promises to back with RAM or page-file space.",
+        "kind": "Term"
+    },
+    {
+        "id": "d6f40a1e4e6e3f5e36a4",
+        "module": 5,
+        "question": "What does Commit limit mean, or what is its function?",
+        "answer": "Maximum system commitment — approximately usable RAM + page-file capacity, less overhead.",
+        "kind": "Term"
+    },
+    {
+        "id": "9c01b8c442854a0a3c77",
+        "module": 5,
+        "question": "What does Available memory mean, or what is its function?",
+        "answer": "RAM readily available for reuse — includes free and standby memory.",
+        "kind": "Term"
+    },
+    {
+        "id": "7836bd4765891f75ddcf",
+        "module": 5,
+        "question": "What does Cached memory mean, or what is its function?",
+        "answer": "RAM retaining reusable data — often reclaimable; not necessarily wasted RAM.",
+        "kind": "Term"
+    },
+    {
+        "id": "0c542d9326284f64b3ee",
+        "module": 5,
+        "question": "What does Hard fault mean, or what is its function?",
+        "answer": "Page must be retrieved from storage — not necessarily a page-file read or physical hardware fault.",
+        "kind": "Term"
+    },
+    {
+        "id": "6f94f5c6a6d66d99139c",
+        "module": 5,
+        "question": "What does Memory pressure mean, or what is its function?",
+        "answer": "Demand approaching available memory resources — look for sustained paging plus low available RAM and slow response.",
+        "kind": "Term"
+    },
+    {
+        "id": "f5c7670e3ea540bf4641",
+        "module": 5,
+        "question": "What does Memory leak mean, or what is its function?",
+        "answer": "Unreleased memory allocation — can consume increasing RAM or commitment over time.",
+        "kind": "Term"
+    },
+    {
+        "id": "085c8c1bdc88be7a508f",
+        "module": 5,
+        "question": "What does OOM mean, or what is its function?",
+        "answer": "Out of Memory — allocation fails; commit or process address-space limit can contribute.",
+        "kind": "Term"
+    },
+    {
+        "id": "66ad44ac52e118bb1a84",
+        "module": 5,
+        "question": "What does VM mean, or what is its function?",
+        "answer": "Virtual Machine — guest RAM allocation affects available host resources; diagnose separately.",
+        "kind": "Term"
+    },
+    {
+        "id": "5e70b6e487f318a85fed",
+        "module": 5,
+        "question": "What does 3 Fs mean, or what is its function?",
+        "answer": "Form, fit and function — verify module type, connector and electrical/functional compatibility.",
+        "kind": "Term"
+    },
+    {
+        "id": "dd72280445e8dad30812",
+        "module": 5,
+        "question": "What does QVL mean, or what is its function?",
+        "answer": "Qualified Vendor List — manufacturer-tested memory configurations; not necessarily exhaustive.",
+        "kind": "Term"
+    },
+    {
+        "id": "9a40904b8e554329807f",
+        "module": 5,
+        "question": "What does ESD mean, or what is its function?",
+        "answer": "Electrostatic Discharge — static transfer can damage electronics; use proper ESD protection.",
+        "kind": "Term"
+    },
+    {
+        "id": "f6e4fc885d8d979e6b65",
+        "module": 5,
+        "question": "What does AC / PSU mean, or what is its function?",
+        "answer": "Alternating Current / Power Supply Unit — disconnect desktop power and isolate laptop battery before service.",
+        "kind": "Term"
+    },
+    {
+        "id": "72015fa7d5b21949ec4e",
+        "module": 5,
+        "question": "What does BIOS / UEFI mean, or what is its function?",
+        "answer": "Basic Input/Output System / Unified Extensible Firmware Interface — firmware initializes hardware and reports installed RAM.",
+        "kind": "Term"
+    },
+    {
+        "id": "b3a22d419db8adf0f33e",
+        "module": 5,
+        "question": "What does POST mean, or what is its function?",
+        "answer": "Power-On Self-Test — startup checks before the operating system loads.",
+        "kind": "Term"
+    },
+    {
+        "id": "df8020068aa0f4f67d32",
+        "module": 5,
+        "question": "What does LED mean, or what is its function?",
+        "answer": "Light-Emitting Diode — diagnostic lights may communicate POST errors.",
+        "kind": "Term"
+    },
+    {
+        "id": "8603bcd352beed54228f",
+        "module": 5,
+        "question": "What does Memory training mean, or what is its function?",
+        "answer": "Firmware calibration of memory settings — can delay first POST after replacing RAM, especially DDR5.",
+        "kind": "Term"
+    },
+    {
+        "id": "2a040e39f3da629fc977",
+        "module": 5,
+        "question": "What does Reseat mean, or what is its function?",
+        "answer": "Remove and reinstall a component — with power isolated; confirm alignment and latch engagement.",
+        "kind": "Term"
+    },
+    {
+        "id": "d9fe1d9fc637fe8ee1b4",
+        "module": 5,
+        "question": "What does Known-good test mean, or what is its function?",
+        "answer": "Test using a verified working component — helps isolate a module, slot or other fault.",
+        "kind": "Term"
+    },
+    {
+        "id": "3ba1a885f184515769f6",
+        "module": 5,
+        "question": "What does CIM / WMI mean, or what is its function?",
+        "answer": "Common Information Model / Windows Management Instrumentation — Windows management information used for hardware inventory.",
+        "kind": "Term"
+    },
+    {
+        "id": "885deb675a4f1f200575",
+        "module": 5,
+        "question": "What does Get-CimInstance mean, or what is its function?",
+        "answer": "PowerShell CIM query cmdlet — Win32_PhysicalMemory inventories RAM; Win32_PageFileUsage checks page files.",
+        "kind": "Term"
+    },
+    {
+        "id": "02b55e7ae7d6c4aa9da7",
+        "module": 5,
+        "question": "What does Task Manager mean, or what is its function?",
+        "answer": "Windows performance monitor — Performance > Memory shows capacity, usage and commitment.",
+        "kind": "Term"
+    },
+    {
+        "id": "0b9c397cbcaaa3920c46",
+        "module": 5,
+        "question": "What does resmon mean, or what is its function?",
+        "answer": "Windows Resource Monitor — Memory tab shows hard faults and memory usage.",
+        "kind": "Term"
+    },
+    {
+        "id": "fda11c1e5da18742bd23",
+        "module": 5,
+        "question": "What does sysdm.cpl mean, or what is its function?",
+        "answer": "Windows System Properties — Advanced performance settings include page-file configuration.",
+        "kind": "Term"
+    },
+    {
+        "id": "5a21e2b214878052a1f0",
+        "module": 5,
+        "question": "What does mdsched.exe mean, or what is its function?",
+        "answer": "Windows Memory Diagnostic — restarts and tests memory; check Event Viewer for results.",
+        "kind": "Term"
+    },
+    {
+        "id": "584d2699dc564eda3ff7",
+        "module": 5,
+        "question": "What does free -h mean, or what is its function?",
+        "answer": "Linux memory summary — shows OS-visible RAM and swap in readable units.",
+        "kind": "Term"
+    },
+    {
+        "id": "37a2ba7bb4ed4da30089",
+        "module": 5,
+        "question": "What does dmidecode -t 17 mean, or what is its function?",
+        "answer": "Linux firmware memory-device inventory — usually requires sudo; hardware reporting may be limited in a VM.",
+        "kind": "Term"
+    },
+    {
+        "id": "299735b9d8a96ef29b70",
+        "module": 5,
+        "question": "How many pins does full-size SDR SDRAM have?",
+        "answer": "168 pins, with two key notches.",
+        "kind": "Fact"
+    },
+    {
+        "id": "50aaef5a9f6bd26a1746",
+        "module": 5,
+        "question": "How many pins does full-size DDR1 have?",
+        "answer": "184 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "0c06f3cd5ab31f877b29",
+        "module": 5,
+        "question": "How many pins does full-size DDR2 have?",
+        "answer": "240 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "4cba7dbfcb2cbaf5770a",
+        "module": 5,
+        "question": "How many pins does full-size DDR3 have?",
+        "answer": "240 pins; different keying from DDR2.",
+        "kind": "Fact"
+    },
+    {
+        "id": "1f62333228c1e845ee21",
+        "module": 5,
+        "question": "How many pins does full-size DDR4 have?",
+        "answer": "288 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "35b63ed8f632bc3edef4",
+        "module": 5,
+        "question": "How many pins does full-size DDR5 have?",
+        "answer": "288 pins; different keying from DDR4.",
+        "kind": "Fact"
+    },
+    {
+        "id": "0787903023cc1c04e5a4",
+        "module": 5,
+        "question": "How many pins does a DDR3 SO-DIMM have?",
+        "answer": "204 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "ad672d40e8dbe2a7af8d",
+        "module": 5,
+        "question": "How many pins does a DDR4 SO-DIMM have?",
+        "answer": "260 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "5d1af8103aa67d2c5e4b",
+        "module": 5,
+        "question": "How many pins does a DDR5 SO-DIMM have?",
+        "answer": "262 pins.",
+        "kind": "Fact"
+    },
+    {
+        "id": "b51cb954a53d14bee512",
+        "module": 5,
+        "question": "What common pin count do DDR1 and DDR2 SO-DIMMs share?",
+        "answer": "200 pins, but different keying/electrical specifications.",
+        "kind": "Fact"
+    },
+    {
+        "id": "d698b1582405419c3a41",
+        "module": 5,
+        "question": "Convert a 1,600 MHz DDR memory I/O clock to MT/s.",
+        "answer": "3,200 MT/s (clock × 2).",
+        "kind": "Fact"
+    },
+    {
+        "id": "165ebdbb69e0d609ba23",
+        "module": 5,
+        "question": "Convert DDR4-3200 to the PC bandwidth rating.",
+        "answer": "PC4-25600 (3,200 × 8 MB/s).",
+        "kind": "Fact"
+    },
+    {
+        "id": "7e1e4c52b30f1264b6f1",
+        "module": 5,
+        "question": "Convert DDR5-6000 to the PC bandwidth rating.",
+        "answer": "PC5-48000 (6,000 × 8 MB/s).",
+        "kind": "Fact"
+    },
+    {
+        "id": "d7fbb8364adeed9bbb0d",
+        "module": 5,
+        "question": "Convert DDR3-1600 to the PC bandwidth rating.",
+        "answer": "PC3-12800 (1,600 × 8 MB/s).",
+        "kind": "Fact"
+    },
+    {
+        "id": "38359b0a940623586955",
+        "module": 5,
+        "question": "What is the theoretical peak bandwidth of one standard DDR4-3200 channel?",
+        "answer": "25.6 GB/s, or 25,600 MB/s.",
+        "kind": "Fact"
+    },
+    {
+        "id": "75e39fbfc87d47ca5fdb",
+        "module": 5,
+        "question": "What is the theoretical peak bandwidth of two such DDR4-3200 channels?",
+        "answer": "51.2 GB/s under ideal conditions.",
+        "kind": "Fact"
+    },
+    {
+        "id": "eb23fa84adcbdfe9d01d",
+        "module": 5,
+        "question": "What is the usual DDR1/DDR2/DDR3/DDR4/DDR5 prefetch sequence?",
+        "answer": "2n / 4n / 8n / 8n / 16n.",
+        "kind": "Fact"
+    },
+    {
+        "id": "306bd5a4d177a1453c8a",
+        "module": 5,
+        "question": "How do you calculate total installed RAM from two 16 GB and two 4 GB modules?",
+        "answer": "40 GB.",
+        "kind": "Fact"
+    },
+    {
+        "id": "52ddb1aead290c506088",
+        "module": 5,
+        "question": "Does a double-sided module necessarily have two ranks?",
+        "answer": "No. Sides describe physical chip placement; ranks describe logical groups selected together.",
+        "kind": "Fact"
+    },
+    {
+        "id": "3bcfe24568b58c56b7ca",
+        "module": 5,
+        "question": "Do four DIMM slots mean four channels?",
+        "answer": "No. Four desktop slots often share two channels.",
+        "kind": "Fact"
+    },
+    {
+        "id": "b7664f4de677f6645aaf",
+        "module": 5,
+        "question": "Which slots are commonly preferred for two DIMMs on a four-slot board?",
+        "answer": "A2 and B2; always check the actual manual.",
+        "kind": "Fact"
+    },
+    {
+        "id": "c6f7506fc8b92aeb99b9",
+        "module": 5,
+        "question": "How many bits can typical SECDED ECC correct and detect?",
+        "answer": "Correct one-bit errors; detect two-bit errors in a protected word.",
+        "kind": "Fact"
+    },
+    {
+        "id": "ac791f9bad461d64c3df",
+        "module": 5,
+        "question": "Can simple parity correct an error?",
+        "answer": "No. It detects odd numbers of flipped bits but does not correct them.",
+        "kind": "Fact"
+    },
+    {
+        "id": "aa9f9cf0251acdf72bf3",
+        "module": 5,
+        "question": "Which CPU-Z tab reports active memory timings and frequency?",
+        "answer": "Memory tab.",
+        "kind": "Fact"
+    },
+    {
+        "id": "a8e0db81ad6c2aa40dc3",
+        "module": 5,
+        "question": "Which CPU-Z tab reports module specifications and profiles?",
+        "answer": "SPD tab.",
+        "kind": "Fact"
+    },
+    {
+        "id": "6573b0a46c760d0d35a8",
+        "module": 5,
+        "question": "Is DDR5 on-die ECC equivalent to system-level ECC?",
+        "answer": "No. On-die ECC protects certain internal chip errors, not end-to-end system-memory data transfers.",
+        "kind": "Fact"
+    },
+    {
+        "id": "734d0a59b9058d756d4b",
+        "module": 5,
+        "question": "Which Windows file is the primary paging file?",
+        "answer": "pagefile.sys.",
+        "kind": "Fact"
+    },
+    {
+        "id": "2e921f4f01a5f37ed67f",
+        "module": 5,
+        "question": "What is the approximate Windows commit limit with 16 GB usable RAM and an 8 GB page file?",
+        "answer": "About 24 GB, less overhead.",
+        "kind": "Fact"
+    },
+    {
+        "id": "09af99c803cb53127d40",
+        "module": 5,
+        "question": "Does 18 GB committed on a PC with 16 GB RAM prove exactly 2 GB is in the page file?",
+        "answer": "No; committed memory and current page-file usage are different measurements.",
+        "kind": "Fact"
+    },
+    {
+        "id": "91b75b501ef52d673258",
+        "module": 5,
+        "question": "What Task Manager values help diagnose memory pressure?",
+        "answer": "Available, In use, Committed; compare with sustained paging, disk activity and responsiveness.",
+        "kind": "Fact"
+    },
+    {
+        "id": "c281512d725695800ac3",
+        "module": 5,
+        "question": "What does a high Hard Faults/sec reading mean?",
+        "answer": "Pages must be fetched from storage; it can include normal file-backed pages and does not itself prove failing hardware.",
+        "kind": "Fact"
+    },
+    {
+        "id": "d5e22ccc18062001881d",
+        "module": 5,
+        "question": "What is the recommended general default for Windows paging file settings?",
+        "answer": "Automatically manage paging file size for all drives.",
+        "kind": "Fact"
+    },
+    {
+        "id": "c3159e1134d8fa2a0d3f",
+        "module": 5,
+        "question": "What is the PowerShell command to list physical memory modules?",
+        "answer": "Get-CimInstance Win32_PhysicalMemory",
+        "kind": "Fact"
+    },
+    {
+        "id": "d9a31521ee93081e6bab",
+        "module": 5,
+        "question": "What is the PowerShell command to query page-file usage?",
+        "answer": "Get-CimInstance Win32_PageFileUsage",
+        "kind": "Fact"
+    },
+    {
+        "id": "84e130a54a4864f70d2e",
+        "module": 5,
+        "question": "What Linux command displays system RAM and swap usage?",
+        "answer": "free -h",
+        "kind": "Fact"
+    },
+    {
+        "id": "b639a4aafccc6c34a113",
+        "module": 5,
+        "question": "What Linux command inventories firmware-reported installed memory devices?",
+        "answer": "sudo dmidecode -t 17",
+        "kind": "Fact"
+    },
+    {
+        "id": "cbad66b79d97f07ce7cf",
+        "module": 5,
+        "question": "How should you handle a DIMM when installing it?",
+        "answer": "By the edges; isolate all power, use ESD protection, align the notch and never force insertion.",
+        "kind": "Fact"
+    },
+    {
+        "id": "35d75a80ef8643d62429",
+        "module": 5,
+        "question": "What does Windows mdsched.exe do?",
+        "answer": "Schedules Windows Memory Diagnostic; save work first because it restarts.",
+        "kind": "Fact"
+    },
+    {
+        "id": "eb43367c7621e752820d",
+        "module": 5,
+        "question": "If the first DDR5 boot after changing RAM is slow, what should you consider before assuming failure?",
+        "answer": "Memory training; allow the manufacturer-recommended time.",
+        "kind": "Fact"
+    }
+]

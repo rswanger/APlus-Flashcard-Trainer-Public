@@ -1,0 +1,22 @@
+[
+    {
+        "module": 2,
+        "title": "Troubleshooting theory",
+        "file": "module02.json"
+    },
+    {
+        "module": 3,
+        "title": "PC components",
+        "file": "module03.json"
+    },
+    {
+        "module": 4,
+        "title": "CPU",
+        "file": "module04.json"
+    },
+    {
+        "module": 5,
+        "title": "RAM",
+        "file": "module05.json"
+    }
+]

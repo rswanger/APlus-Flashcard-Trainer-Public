@@ -1,0 +1,205 @@
+[
+    {
+        "id": "be6a9c9c3c5b3b83490d",
+        "module": 3,
+        "question": "What does PC mean, or what is its function?",
+        "answer": "Personal Computer — general-purpose computer for an individual user.",
+        "kind": "Term"
+    },
+    {
+        "id": "5873a9e520ead9bc7cb4",
+        "module": 3,
+        "question": "What does ATX mean, or what is its function?",
+        "answer": "Advanced Technology Extended — standard desktop motherboard form factor.",
+        "kind": "Term"
+    },
+    {
+        "id": "aa02cf4904791f785701",
+        "module": 3,
+        "question": "What does E-ATX mean, or what is its function?",
+        "answer": "Extended ATX — larger ATX-family motherboard; check case support.",
+        "kind": "Term"
+    },
+    {
+        "id": "27ad8368b49c9a10962f",
+        "module": 3,
+        "question": "What does microATX / Mini-ITX mean, or what is its function?",
+        "answer": "Motherboard form factors — compact board designs; verify dimensions and mounting.",
+        "kind": "Term"
+    },
+    {
+        "id": "36bb88de55e4ac7c85b7",
+        "module": 3,
+        "question": "What does SFF mean, or what is its function?",
+        "answer": "Small Form Factor — compact computer or case design.",
+        "kind": "Term"
+    },
+    {
+        "id": "ba572add52838a9661dc",
+        "module": 3,
+        "question": "What does CPU mean, or what is its function?",
+        "answer": "Central Processing Unit — executes program instructions.",
+        "kind": "Term"
+    },
+    {
+        "id": "06b6fe67ca0a905b6cc2",
+        "module": 3,
+        "question": "What does GPU mean, or what is its function?",
+        "answer": "Graphics Processing Unit — processes graphics and parallel workloads.",
+        "kind": "Term"
+    },
+    {
+        "id": "f9e7a1d02e2608c3bee7",
+        "module": 3,
+        "question": "What does PSU mean, or what is its function?",
+        "answer": "Power Supply Unit — converts incoming power to usable PC power.",
+        "kind": "Term"
+    },
+    {
+        "id": "74e5177447058ad90f17",
+        "module": 3,
+        "question": "What does RAM mean, or what is its function?",
+        "answer": "Random Access Memory — volatile working memory.",
+        "kind": "Term"
+    },
+    {
+        "id": "a4eff950027c47548a1b",
+        "module": 3,
+        "question": "What does SSD mean, or what is its function?",
+        "answer": "Solid-State Drive — nonvolatile flash storage.",
+        "kind": "Term"
+    },
+    {
+        "id": "3a359aa50db02b16691b",
+        "module": 3,
+        "question": "What does HDD mean, or what is its function?",
+        "answer": "Hard Disk Drive — nonvolatile magnetic storage with moving parts.",
+        "kind": "Term"
+    },
+    {
+        "id": "9ead1df0e3c7f7600515",
+        "module": 3,
+        "question": "What does OS mean, or what is its function?",
+        "answer": "Operating System — manages hardware and applications.",
+        "kind": "Term"
+    },
+    {
+        "id": "1296770129a536c87c67",
+        "module": 3,
+        "question": "What does USB mean, or what is its function?",
+        "answer": "Universal Serial Bus — data and power interface; A/B/C are connector shapes.",
+        "kind": "Term"
+    },
+    {
+        "id": "25b21ba3fba1bc3c7059",
+        "module": 3,
+        "question": "What does HDMI mean, or what is its function?",
+        "answer": "High-Definition Multimedia Interface — digital video and audio.",
+        "kind": "Term"
+    },
+    {
+        "id": "970fc8312bcf470f6d15",
+        "module": 3,
+        "question": "What does DP mean, or what is its function?",
+        "answer": "DisplayPort — digital display interface.",
+        "kind": "Term"
+    },
+    {
+        "id": "b680e739c174fed18fca",
+        "module": 3,
+        "question": "What does VGA mean, or what is its function?",
+        "answer": "Video Graphics Array — legacy analog video.",
+        "kind": "Term"
+    },
+    {
+        "id": "f06dab3bfa3604aaa6f1",
+        "module": 3,
+        "question": "What does TOSLINK mean, or what is its function?",
+        "answer": "Toshiba Link — optical digital audio connection.",
+        "kind": "Term"
+    },
+    {
+        "id": "e07765da870fd2c1cf56",
+        "module": 3,
+        "question": "What does Thunderbolt mean, or what is its function?",
+        "answer": "High-speed interface — data/video/power; not every USB-C port supports it.",
+        "kind": "Term"
+    },
+    {
+        "id": "fc258aaf0261faef1d0b",
+        "module": 3,
+        "question": "What does LGA / PGA / BGA mean, or what is its function?",
+        "answer": "Land / Pin / Ball Grid Array — socket or package contact designs, detailed in Module 4.",
+        "kind": "Term"
+    },
+    {
+        "id": "b13e7231e93d34fb4536",
+        "module": 3,
+        "question": "What does Form factor mean, or what is its function?",
+        "answer": "Physical design standard — size, mounting, and other compatibility constraints.",
+        "kind": "Term"
+    },
+    {
+        "id": "91f505b6125f93e3dd57",
+        "module": 3,
+        "question": "What does Volatile / nonvolatile mean, or what is its function?",
+        "answer": "Memory persistence — RAM loses contents without power; SSD/HDD retain saved data.",
+        "kind": "Term"
+    },
+    {
+        "id": "f940c51c2470e2b7b997",
+        "module": 3,
+        "question": "What are the three common USB connector shapes?",
+        "answer": "Type-A: rectangular. Type-B: roughly square. Type-C: reversible oval.",
+        "kind": "Fact"
+    },
+    {
+        "id": "6b1cb0addfc136efeee5",
+        "module": 3,
+        "question": "Does a USB-C connector guarantee Thunderbolt or a specific speed?",
+        "answer": "No. USB-C describes the connector shape; verify protocol and capability.",
+        "kind": "Fact"
+    },
+    {
+        "id": "05ea381b6bb9f035f644",
+        "module": 3,
+        "question": "Which common display connector is analog?",
+        "answer": "VGA (Video Graphics Array).",
+        "kind": "Fact"
+    },
+    {
+        "id": "4bedc7121f2cba7f46ec",
+        "module": 3,
+        "question": "Which audio connector uses light rather than electrical signals?",
+        "answer": "TOSLINK (optical digital audio).",
+        "kind": "Fact"
+    },
+    {
+        "id": "3c3ed2780865995e1138",
+        "module": 3,
+        "question": "Which component executes instructions?",
+        "answer": "CPU.",
+        "kind": "Fact"
+    },
+    {
+        "id": "ad25d06919d25dd86d59",
+        "module": 3,
+        "question": "Which component interconnects the computer hardware?",
+        "answer": "Motherboard, through its buses and interconnects.",
+        "kind": "Fact"
+    },
+    {
+        "id": "713128e46627a7c2c9e6",
+        "module": 3,
+        "question": "Which component converts incoming power for the PC?",
+        "answer": "PSU.",
+        "kind": "Fact"
+    },
+    {
+        "id": "2580b1b6518f68c35642",
+        "module": 3,
+        "question": "What is the difference between RAM and SSD/HDD storage?",
+        "answer": "RAM is volatile working memory; SSD/HDD retain data without power.",
+        "kind": "Fact"
+    }
+]
